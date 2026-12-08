@@ -1,2 +1,2 @@
-ghcr.io/metacubex/metacubexd-server:lates
+metacubex/metacubexd-server:lates
 
