@@ -1,2 +1,2 @@
-metacubex/mihomo:latest
+ghcr.io/metacubex/metacubexd-server:lates
 
